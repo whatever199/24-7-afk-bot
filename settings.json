@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "RyuuVerse_.aternos.me:45428",
+    "port": 45428,
     "version": "1.20.1",
     "try-creative": false
   },
